@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flor de Mandacaru | Cardápio Completo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container barra-navegacao">
+            <a href="index.html" class="marca">
+                <div class="marca-icone">FM</div>
+                <div>
+                    <span class="marca-nome">Flor de Mandacaru</span>
+                    <span class="marca-subtitulo">Culinária Regional • Vale do São Francisco</span>
+                </div>
+            </a>
+
+            <button type="button" id="btn-mobile" class="btn-mobile" aria-expanded="false" aria-controls="menu-links">
+                Menu
+            </button>
+
+            <nav id="menu-links" class="menu-links" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="cardapio.html" class="ativo">Cardápio</a>
+                <a href="contato.html">Localização &amp; Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-pagina">
+            <div class="container">
+                <span class="selo">Sabores do Sertão e do Rio São Francisco</span>
+                <h1>Cardápio Completo</h1>
+                <p>Explore todas as categorias de pratos, entradas, acompanhamentos, sobremesas e bebidas da casa.</p>
+            </div>
+        </section>
+
+        <div class="barra-filtros">
+            <div class="container">
+                <input
+                    type="search"
+                    id="busca-cardapio"
+                    class="campo-busca"
+                    placeholder="Buscar prato ou ingrediente (ex.: carne de sol, surubim, bode)..."
+                    aria-label="Buscar no cardápio"
+                >
+                <div id="lista-categorias" class="lista-categorias" role="group" aria-label="Categorias do cardápio"></div>
+            </div>
+        </div>
+
+        <section class="secao">
+            <div class="container">
+                <div id="container-cardapio"></div>
+
+                <div id="aviso-vazio" class="aviso-vazio" style="display: none;">
+                    <h3>Nenhum prato encontrado</h3>
+                    <p style="color: var(--texto-secundario); margin-top: 6px;">
+                        Tente outro termo na busca ou redefina os filtros de categoria.
+                    </p>
+                    <button type="button" id="btn-limpar-filtros" class="btn btn-primario" style="margin-top: 16px;">
+                        Mostrar Todo o Cardápio
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <div class="grid-3">
+                <div>
+                    <h4>Flor de Mandacaru</h4>
+                    <p>Culinária regional com identidade sertaneja no Vale do São Francisco.</p>
+                </div>
+                <div>
+                    <h4>Páginas</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cardapio.html">Cardápio Completo</a></li>
+                        <li><a href="contato.html">Localização &amp; Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>Av. Adolfo Viana, 1240 — Orla, Juazeiro - BA</li>
+                        <li>Telefone: (74) 3611-4820</li>
+                        <li>WhatsApp: (74) 98845-1920</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-base">
+                <span>&copy; 2026 Restaurante Flor de Mandacaru. Todos os direitos reservados.</span>
+                <span>Vale do São Francisco • Juazeiro - BA / Petrolina - PE</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

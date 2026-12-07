@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flor de Mandacaru | Localização e Contato</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <div class="container barra-navegacao">
+            <a href="index.html" class="marca">
+                <div class="marca-icone">FM</div>
+                <div>
+                    <span class="marca-nome">Flor de Mandacaru</span>
+                    <span class="marca-subtitulo">Culinária Regional • Vale do São Francisco</span>
+                </div>
+            </a>
+
+            <button type="button" id="btn-mobile" class="btn-mobile" aria-expanded="false" aria-controls="menu-links">
+                Menu
+            </button>
+
+            <nav id="menu-links" class="menu-links" aria-label="Navegação principal">
+                <a href="index.html">Início</a>
+                <a href="cardapio.html">Cardápio</a>
+                <a href="contato.html" class="ativo">Localização &amp; Contato</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="banner-pagina">
+            <div class="container">
+                <span class="selo">Reservas, Dúvidas e Atendimento</span>
+                <h1>Localização e Contato</h1>
+                <p>Veja como chegar ao restaurante, confira nossos horários e envie sua mensagem ou pedido de reserva.</p>
+            </div>
+        </section>
+
+        <section class="secao">
+            <div class="container">
+                <div class="grid-3" style="margin-bottom: 36px;">
+                    <div class="card card-diferencial">
+                        <h3>Endereço</h3>
+                        <p style="color: var(--texto-secundario); font-size: 0.92rem;">
+                            Av. Adolfo Viana, nº 1240 — Orla Fluvial<br>
+                            Juazeiro - BA, CEP 48903-580
+                        </p>
+                    </div>
+                    <div class="card card-diferencial">
+                        <h3>Horário de Funcionamento</h3>
+                        <p style="color: var(--texto-secundario); font-size: 0.92rem;">
+                            Terça a Quinta: 11h30 às 23h00<br>
+                            Sexta e Sábado: 11h30 às 00h30<br>
+                            Domingo: 11h30 às 17h00
+                        </p>
+                    </div>
+                    <div class="card card-diferencial">
+                        <h3>Canais de Atendimento</h3>
+                        <p style="color: var(--texto-secundario); font-size: 0.92rem;">
+                            Telefone: (74) 3611-4820<br>
+                            WhatsApp: (74) 98845-1920<br>
+                            E-mail: contato@flordemandacaru.com.br
+                        </p>
+                    </div>
+                </div>
+
+                <div class="grid-2">
+                    <div class="painel-box">
+                        <h2 style="font-size: 1.65rem; margin-bottom: 6px;">Envie uma Mensagem</h2>
+                        <p style="color: var(--texto-secundario); font-size: 0.92rem; margin-bottom: 20px;">
+                            Preencha o formulário abaixo para reservas ou informações.
+                        </p>
+
+                        <form id="form-contato" novalidate>
+                            <div class="grupo-campo">
+                                <label for="nome">Nome Completo *</label>
+                                <input type="text" id="nome" name="nome" placeholder="Seu nome completo" required>
+                            </div>
+
+                            <div class="grupo-campo">
+                                <label for="telefone">Telefone / WhatsApp *</label>
+                                <input type="tel" id="telefone" name="telefone" placeholder="(74) 99999-9999" required>
+                            </div>
+
+                            <div class="grupo-campo">
+                                <label for="email">E-mail *</label>
+                                <input type="email" id="email" name="email" placeholder="seuemail@exemplo.com" required>
+                            </div>
+
+                            <div class="grupo-campo">
+                                <label for="assunto">Assunto</label>
+                                <select id="assunto" name="assunto">
+                                    <option value="Reserva de Mesa">Reserva de Mesa</option>
+                                    <option value="Eventos e Confraternizações">Eventos e Confraternizações</option>
+                                    <option value="Delivery / Encomendas">Delivery / Encomendas</option>
+                                    <option value="Dúvidas e Sugestões">Dúvidas e Sugestões</option>
+                                </select>
+                            </div>
+
+                            <div class="grupo-campo">
+                                <label for="mensagem">Mensagem *</label>
+                                <textarea id="mensagem" name="mensagem" rows="4" placeholder="Informe data, horário, quantidade de pessoas ou sua dúvida..." required></textarea>
+                            </div>
+
+                            <div id="feedback-form" style="display: none;"></div>
+
+                            <button type="submit" class="btn btn-primario" style="width: 100%;">
+                                Enviar Mensagem
+                            </button>
+                        </form>
+                    </div>
+
+                    <div>
+                        <div class="painel-box">
+                            <h2 style="font-size: 1.5rem;">Localização na Região</h2>
+                            <p style="color: var(--texto-secundario); font-size: 0.88rem;">
+                                Orla de Juazeiro - BA • Vale do São Francisco
+                            </p>
+                            <iframe
+                                title="Mapa da localização em Juazeiro - BA"
+                                src="https://www.openstreetmap.org/export/embed.html?bbox=-40.5150%2C-9.4200%2C-40.4850%2C-9.4000&amp;layer=mapnik&amp;marker=-9.4105%2C-40.5015"
+                                class="mapa-iframe"
+                                loading="lazy">
+                            </iframe>
+                        </div>
+
+                        <div class="box-whatsapp">
+                            <div>
+                                <h4>Atendimento via WhatsApp</h4>
+                                <p>Fale direto com a equipe para reservas rápidas.</p>
+                            </div>
+                            <a
+                                href="https://wa.me/5574988451920?text=Ol%C3%A1!%20Gostaria%20de%20fazer%20uma%20reserva%20no%20Restaurante%20Flor%20de%20Mandacaru."
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="btn btn-destaque"
+                            >
+                                Chamar no WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <div class="container">
+            <div class="grid-3">
+                <div>
+                    <h4>Flor de Mandacaru</h4>
+                    <p>Culinária regional com identidade sertaneja no Vale do São Francisco.</p>
+                </div>
+                <div>
+                    <h4>Páginas</h4>
+                    <ul>
+                        <li><a href="index.html">Início</a></li>
+                        <li><a href="cardapio.html">Cardápio Completo</a></li>
+                        <li><a href="contato.html">Localização &amp; Contato</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Contato</h4>
+                    <ul>
+                        <li>Av. Adolfo Viana, 1240 — Orla, Juazeiro - BA</li>
+                        <li>Telefone: (74) 3611-4820</li>
+                        <li>WhatsApp: (74) 98845-1920</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="rodape-base">
+                <span>&copy; 2026 Restaurante Flor de Mandacaru. Todos os direitos reservados.</span>
+                <span>Vale do São Francisco • Juazeiro - BA / Petrolina - PE</span>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
